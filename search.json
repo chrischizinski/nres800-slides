@@ -1358,11 +1358,18 @@
     "text": "File It (10 min)\n\nTheir repo: Issues &gt; New issue\nTitle: Peer review: &lt;your name&gt;\nPaste; Preview; Create\nCopy the Issue address &gt; Canvas Peer Review: Giving"
   },
   {
+    "objectID": "slides/10-peer-review.html#find-your-issue-number",
+    "href": "slides/10-peer-review.html#find-your-issue-number",
+    "title": "Module 10: Peer Review",
+    "section": "Find Your Issue Number",
+    "text": "Find Your Issue Number\nOpen Issues on your repository, then the review. The number is in three places:\n\nAfter the title: Peer review: Sam #1\nIn the Issues list: #1 opened by …\nAt the end of the address: .../issues/1\n\nIt is almost always #1. Two kinds of numbers:\n\n#1 = the Issue, the whole review. Every commit uses it\n1, 2, 3 inside it = your reviewer’s comments. Name those in words: Add axis units, comment 2 (refs #1)"
+  },
+  {
     "objectID": "slides/10-peer-review.html#respond-to-your-review",
     "href": "slides/10-peer-review.html#respond-to-your-review",
     "title": "Module 10: Peer Review",
     "section": "Respond To Your Review",
-    "text": "Respond To Your Review\nYour review is an Issue on your repository (Issues tab). Make every fix in your own project folder, not the review folder.\n\nPlan first. Read all of it, change nothing. Order: does not render &gt; analysis &gt; presentation\nEach numbered comment: change it, or decline with a reason\nOne comment at a time: change, re-render, check, commit, push. End the message with (refs #1) (your Issue’s number)\n\nExample: Explain why 54 zero-depth rows were dropped (refs #1)\nDesktop: Summary, Commit to main, Push origin\nPositron: stage, message, Commit, Sync"
+    "text": "Respond To Your Review\nYour review is an Issue on your repository (Issues tab). Make every fix in your own project folder, not the review folder.\n\nPlan first. Read all of it, change nothing. Order: does not render &gt; analysis &gt; presentation\nEach numbered comment: change it, or decline with a reason\nOne comment at a time: change, re-render, check, commit, push. End the message with (refs #1) (the Issue number)\n\nExample: Explain why 54 zero-depth rows were dropped (refs #1)\nDesktop: Summary, Commit to main, Push origin\nPositron: stage, message, Commit, Sync"
   },
   {
     "objectID": "slides/10-peer-review.html#reply-then-close-with-a-commit",
