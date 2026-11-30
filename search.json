@@ -1341,7 +1341,7 @@
     "href": "slides/10-peer-review.html#checklist-spot-check-10-min",
     "title": "Module 10: Peer Review",
     "section": "Checklist Spot-Check (10 min)",
-    "text": "Checklist Spot-Check (10 min)\nAgainst the final report checklist, mark each line present / missing / unclear.\nIt is a draft. “Missing” is expected. Honest beats kind: they need to know before Dec 16, not after."
+    "text": "Checklist Spot-Check (10 min)\nAgainst the final report checklist, mark each line present / missing / unclear.\nIt is a draft. “Missing” is expected. Honest beats kind: they need to know before Dec 16, not after.\nTable: counts only if made with gt or flextable. A printed data frame or tibble is “missing”."
   },
   {
     "objectID": "slides/10-peer-review.html#three-comments-35-min",
