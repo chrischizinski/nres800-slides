@@ -1362,14 +1362,14 @@
     "href": "slides/10-peer-review.html#respond-to-your-review",
     "title": "Module 10: Peer Review",
     "section": "Respond To Your Review",
-    "text": "Respond To Your Review\nYour review is an Issue on your repository (Issues tab). Read all of it before changing anything. Make every fix in your own project folder, not the review folder.\n\nReproducibility first. If it did not render for your reviewer, fix that\nEach numbered comment: change it, or decline with a reason\nOne fix per commit. End the message with (refs #1), using your Issue’s number. GitHub then lists that commit on the Issue\n\nExample: Explain why 54 zero-depth rows were dropped (refs #1)\nDesktop: Summary, Commit to main, Push origin\nPositron: stage, message, Commit, Sync"
+    "text": "Respond To Your Review\nYour review is an Issue on your repository (Issues tab). Make every fix in your own project folder, not the review folder.\n\nPlan first. Read all of it, change nothing. Order: does not render &gt; analysis &gt; presentation\nEach numbered comment: change it, or decline with a reason\nOne comment at a time: change, re-render, check, commit, push. End the message with (refs #1) (your Issue’s number)\n\nExample: Explain why 54 zero-depth rows were dropped (refs #1)\nDesktop: Summary, Commit to main, Push origin\nPositron: stage, message, Commit, Sync"
   },
   {
     "objectID": "slides/10-peer-review.html#reply-then-close-with-a-commit",
     "href": "slides/10-peer-review.html#reply-then-close-with-a-commit",
     "title": "Module 10: Peer Review",
     "section": "Reply, Then Close With A Commit",
-    "text": "Reply, Then Close With A Commit\nReply on the Issue with one line per comment: what changed and in which commit (the short code from the Desktop History tab), or why you declined.\n1. Changed in a1b2c3d: Methods now says 54 rows had depth 0 and why.\n2. Declined: 2019 stays in; it is the event the question is about.\n\nLast fix: end the message with (closes #1). When you push, GitHub closes the Issue and links that commit\nDo not close it with the button: the closing commit is graded\nDone by Sun Dec 13, Issue URL on Canvas Peer Review: Responding"
+    "text": "Reply, Then Close With A Commit\nWhen the fixes are done, reply once on the Issue, one line per comment: what changed and in which commit (the short code from the Desktop History tab), or why you declined.\n1. Changed in a1b2c3d: Methods now says 54 rows had depth 0 and why.\n2. Declined: 2019 stays in; it is the event the question is about.\n\nLast fix: end the message with (closes #1). When you push, GitHub closes the Issue and links that commit\nDo not close it with the button: the closing commit is graded\nDone by Sun Dec 13, Issue URL on Canvas Peer Review: Responding"
   },
   {
     "objectID": "slides/10-peer-review.html#tag-v1.0-when-you-are-finished",
