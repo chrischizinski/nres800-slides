@@ -188,6 +188,9 @@ unclear.
 It is a **draft**. "Missing" is expected. Honest beats kind: they need to
 know before Dec 16, not after.
 
+**Table:** counts only if made with **`gt`** or **`flextable`**. A printed
+data frame or tibble is "missing".
+
 ```{r}
 #| echo: false
 countdown(minutes = 10)
