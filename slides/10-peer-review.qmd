@@ -55,6 +55,8 @@ slide_table <- function(df) {
 - You review **your reviewee**. Someone else is reviewing **you**, right now
 - The list is on Canvas
 - Everything is in the book: **Peer Review And Revision**
+- **Change: no class Mon Dec 7.** Today also covers responding to your
+  review and tagging `v1.0`. Optional drop-in help in the Dec 7 class time
 
 ## Why Review?
 
@@ -175,7 +177,7 @@ Write it in a text file first. GitHub does not save a half-written Issue.
 countdown(minutes = 10)
 ```
 
-## Checklist Spot-Check (15 min)
+## Checklist Spot-Check (10 min)
 
 Against the **final report checklist**, mark each line present / missing /
 unclear.
@@ -185,10 +187,10 @@ know before Dec 16, not after.
 
 ```{r}
 #| echo: false
-countdown(minutes = 15)
+countdown(minutes = 10)
 ```
 
-## Three Comments (45 min)
+## Three Comments (35 min)
 
 - One on a **cleaning decision**
 - One on a **figure**
@@ -200,10 +202,10 @@ I am coming round to read drafts.
 
 ```{r}
 #| echo: false
-countdown(minutes = 45)
+countdown(minutes = 35)
 ```
 
-## File It (15 min)
+## File It (10 min)
 
 1. Their repo: **Issues > New issue**
 2. Title: `Peer review: <your name>`
@@ -212,21 +214,69 @@ countdown(minutes = 45)
 
 ```{r}
 #| echo: false
-countdown(minutes = 15)
+countdown(minutes = 10)
 ```
 
-## Your Own Review
+## Respond To Your Review
 
-Check **Issues** on **your** repository.
+Your review is an Issue on **your** repository (**Issues** tab). Read all
+of it before changing anything. Make every fix in your **own** project
+folder, not the review folder.
 
-- **Read it.** Do not answer yet: that is Dec 7
-- One comment = change it, or decline with a reason
-- Commits say `refs #1`; the last says `closes #1`
+1. **Reproducibility first.** If it did not render for your reviewer, fix that
+2. Each numbered comment: **change it**, or **decline with a reason**
+3. One fix per commit. End the message with `(refs #1)`, using your
+   Issue's number. GitHub then lists that commit on the Issue
+    - Example: `Explain why 54 zero-depth rows were dropped (refs #1)`
+    - **Desktop:** Summary, **Commit to main**, **Push origin**
+    - **Positron:** stage, message, **Commit**, **Sync**
+
+## Reply, Then Close With A Commit
+
+Reply on the Issue with one line per comment: what changed and in which
+commit (the short code from the Desktop **History** tab), or why you declined.
+
+```text
+1. Changed in a1b2c3d: Methods now says 54 rows had depth 0 and why.
+2. Declined: 2019 stays in; it is the event the question is about.
+```
+
+- Last fix: end the message with `(closes #1)`. When you push, GitHub
+  closes the Issue and links that commit
+- **Do not** close it with the button: the closing commit is graded
+- Done by **Sun Dec 13**, Issue URL on Canvas **Peer Review: Responding**
+
+## Tag `v1.0` When You Are Finished
+
+The instructor grades the commit your **latest tag** points to.
+
+- **GitHub website:** **Releases > Draft a new release**, tag `v1.0`
+  (**Create new tag on publish**), target `main`, **Publish release**
+- **GitHub Desktop:** push first, **History**, right-click newest commit,
+  **Create Tag...** `v1.0`, **Push origin** again
+- Check: repo page shows the tag. Fixed something later? Tag `v1.1`
+
+By **Wed Dec 16, 11:59 PM**. Book chapter, Part 3, has the terminal route.
+
+## Work Time (25 min)
+
+- **Your review has arrived:** start answering it (previous slides).
+  Reproducibility problems first
+- **No review yet:** clone **your own** repository into a new folder and
+  render it. That is exactly what your reviewer sees. Fix any problem in
+  your original folder, then go through the final report checklist (book:
+  **Your Project Repository**)
+- Before you leave: **commit and push** from your original folder
+
+```{r}
+#| echo: false
+countdown(minutes = 25)
+```
 
 ## What Is Next
 
 - **Wed Dec 2, 11:59 PM:** review Issue filed, URL on Canvas
-- **Mon Dec 7 (last class):** revision workshop, respond and fix
+- **Mon Dec 7:** no class. Optional drop-in help in the usual class time
 - **Sun Dec 13:** every comment answered; Issue closed by a commit
 - **Wed Dec 16, 11:59 PM:** final push + **`v1.0` tag**
 
@@ -235,4 +285,4 @@ Check **Issues** on **your** repository.
 - [ ] Review Issue filed (or saved in a text file to finish by Dec 2)
 - [ ] Nothing committed or pushed from the review folder
 - [ ] Review folder deleted (once filed)
-- [ ] Read the review on your own repository
+- [ ] Read the review on your own repository; any fixes committed and pushed
