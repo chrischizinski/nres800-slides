@@ -220,6 +220,21 @@ countdown(minutes = 35)
 countdown(minutes = 10)
 ```
 
+## Find Your Issue Number
+
+Open **Issues** on **your** repository, then the review. The number is in
+three places:
+
+- **After the title:** Peer review: Sam **#1**
+- **In the Issues list:** **#1** opened by ...
+- **At the end of the address:** `.../issues/1`
+
+It is almost always **#1**. Two kinds of numbers:
+
+- **#1** = the **Issue**, the whole review. **Every** commit uses it
+- **1, 2, 3** inside it = your reviewer's **comments**. Name those in
+  words: `Add axis units, comment 2 (refs #1)`
+
 ## Respond To Your Review
 
 Your review is an Issue on **your** repository (**Issues** tab). Make
@@ -229,7 +244,7 @@ every fix in your **own** project folder, not the review folder.
    render** > **analysis** > **presentation**
 2. Each numbered comment: **change it**, or **decline with a reason**
 3. **One comment at a time:** change, re-render, check, commit, push.
-   End the message with `(refs #1)` (your Issue's number)
+   End the message with `(refs #1)` (the **Issue** number)
     - Example: `Explain why 54 zero-depth rows were dropped (refs #1)`
     - **Desktop:** Summary, **Commit to main**, **Push origin**
     - **Positron:** stage, message, **Commit**, **Sync**
