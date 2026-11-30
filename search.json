@@ -1316,11 +1316,11 @@
     "text": "You Can Push To Their Repo. Don’t.\n\nRendering rewrites report.html in your copy\nDesktop and Positron will offer to commit it\nDo not commit. Do not push. The Issue is the whole review\nDelete the folder when the Issue is filed"
   },
   {
-    "objectID": "slides/10-peer-review.html#step-3-render-no-edits-20-min",
-    "href": "slides/10-peer-review.html#step-3-render-no-edits-20-min",
+    "objectID": "slides/10-peer-review.html#step-3-render-20-min",
+    "href": "slides/10-peer-review.html#step-3-render-20-min",
     "title": "Module 10: Peer Review",
-    "section": "Step 3: Render, No Edits (20 min)",
-    "text": "Step 3: Render, No Edits (20 min)\n\nOpen the folder. Restart R\nOpen report.qmd, Render. Do not edit any file\nFill in Reproducibility check in the template\n\n\n\n\n\n\n\n\n\nYou see\nDo this\n\n\n\n\nthere is no package called\ninstall.packages(), render again, note it\n\n\nAny other error\nCopy the exact message. Read their report.html\n\n\nNo data, README says why\nGet the file from the author, put in data/raw/"
+    "section": "Step 3: Render (20 min)",
+    "text": "Step 3: Render (20 min)\n\nOpen the folder. Restart R\nOpen report.qmd, Render. First render: no edits at all\nFill in Reproducibility check in the template\n\n\n\n\n\n\n\n\n\nYou see\nDo this\n\n\n\n\nthere is no package called\ninstall.packages(), render again, note it\n\n\nAny other error\nCopy the exact message first. Then try one small fix (path, data file), 10 min max, and write down what you changed\n\n\nStill fails\nReview from report.qmd (and report.html if there). Say so in the Issue\n\n\nNo data, README says why\nGet the file from the author, put in data/raw/\n\n\n\n\n\n\n\nDo not wait for the author to fix it, and never push your fix."
   },
   {
     "objectID": "slides/10-peer-review.html#the-template",
