@@ -137,10 +137,10 @@ countdown(minutes = 10)
 - **Do not commit. Do not push.** The Issue is the whole review
 - Delete the folder when the Issue is filed
 
-## Step 3: Render, No Edits (20 min)
+## Step 3: Render (20 min)
 
 1. Open the folder. **Restart R**
-2. Open `report.qmd`, **Render**. Do not edit any file
+2. Open `report.qmd`, **Render**. First render: **no edits** at all
 3. Fill in **Reproducibility check** in the template
 
 ```{r}
@@ -148,11 +148,14 @@ countdown(minutes = 10)
 tibble::tribble(
   ~`You see`, ~`Do this`,
   "`there is no package called`", "`install.packages()`, render again, note it",
-  "Any other error", "Copy the **exact** message. Read their `report.html`",
+  "Any other error", "Copy the **exact** message first. Then try **one small fix** (path, data file), **10 min max**, and write down what you changed",
+  "Still fails", "Review from `report.qmd` (and `report.html` if there). Say so in the Issue",
   "No data, README says why", "Get the file from the author, put in `data/raw/`"
 ) |>
   slide_table()
 ```
+
+**Do not wait** for the author to fix it, and **never push** your fix.
 
 ```{r}
 #| echo: false
