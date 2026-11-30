@@ -1271,7 +1271,7 @@
     "href": "slides/10-peer-review.html#today",
     "title": "Module 10: Peer Review",
     "section": "Today",
-    "text": "Today\n\n\nClone\n\n\n-&gt;\n\n\nRender\n\n\n-&gt;\n\n\nWrite\n\n\n-&gt;\n\n\nFile Issue\n\n\n\nNo new R today. The review is the work.\n\n\nYou review your reviewee. Someone else is reviewing you, right now\nThe list is on Canvas\nEverything is in the book: Peer Review And Revision"
+    "text": "Today\n\n\nClone\n\n\n-&gt;\n\n\nRender\n\n\n-&gt;\n\n\nWrite\n\n\n-&gt;\n\n\nFile Issue\n\n\n\nNo new R today. The review is the work.\n\n\nYou review your reviewee. Someone else is reviewing you, right now\nThe list is on Canvas\nEverything is in the book: Peer Review And Revision\nChange: no class Mon Dec 7. Today also covers responding to your review and tagging v1.0. Optional drop-in help in the Dec 7 class time"
   },
   {
     "objectID": "slides/10-peer-review.html#why-review",
@@ -1337,45 +1337,66 @@
     "text": "Break (10 min)"
   },
   {
-    "objectID": "slides/10-peer-review.html#checklist-spot-check-15-min",
-    "href": "slides/10-peer-review.html#checklist-spot-check-15-min",
+    "objectID": "slides/10-peer-review.html#checklist-spot-check-10-min",
+    "href": "slides/10-peer-review.html#checklist-spot-check-10-min",
     "title": "Module 10: Peer Review",
-    "section": "Checklist Spot-Check (15 min)",
-    "text": "Checklist Spot-Check (15 min)\nAgainst the final report checklist, mark each line present / missing / unclear.\nIt is a draft. “Missing” is expected. Honest beats kind: they need to know before Dec 16, not after."
+    "section": "Checklist Spot-Check (10 min)",
+    "text": "Checklist Spot-Check (10 min)\nAgainst the final report checklist, mark each line present / missing / unclear.\nIt is a draft. “Missing” is expected. Honest beats kind: they need to know before Dec 16, not after."
   },
   {
-    "objectID": "slides/10-peer-review.html#three-comments-45-min",
-    "href": "slides/10-peer-review.html#three-comments-45-min",
+    "objectID": "slides/10-peer-review.html#three-comments-35-min",
+    "href": "slides/10-peer-review.html#three-comments-35-min",
     "title": "Module 10: Peer Review",
-    "section": "Three Comments (45 min)",
-    "text": "Three Comments (45 min)\n\nOne on a cleaning decision\nOne on a figure\nOne on the interpretation: does the text claim more than the data show?\n\nEach: Where / What I saw / Why it matters / Suggestion or question. I am coming round to read drafts."
+    "section": "Three Comments (35 min)",
+    "text": "Three Comments (35 min)\n\nOne on a cleaning decision\nOne on a figure\nOne on the interpretation: does the text claim more than the data show?\n\nEach: Where / What I saw / Why it matters / Suggestion or question. I am coming round to read drafts."
   },
   {
-    "objectID": "slides/10-peer-review.html#file-it-15-min",
-    "href": "slides/10-peer-review.html#file-it-15-min",
+    "objectID": "slides/10-peer-review.html#file-it-10-min",
+    "href": "slides/10-peer-review.html#file-it-10-min",
     "title": "Module 10: Peer Review",
-    "section": "File It (15 min)",
-    "text": "File It (15 min)\n\nTheir repo: Issues &gt; New issue\nTitle: Peer review: &lt;your name&gt;\nPaste; Preview; Create\nCopy the Issue address &gt; Canvas Peer Review: Giving"
+    "section": "File It (10 min)",
+    "text": "File It (10 min)\n\nTheir repo: Issues &gt; New issue\nTitle: Peer review: &lt;your name&gt;\nPaste; Preview; Create\nCopy the Issue address &gt; Canvas Peer Review: Giving"
   },
   {
-    "objectID": "slides/10-peer-review.html#your-own-review",
-    "href": "slides/10-peer-review.html#your-own-review",
+    "objectID": "slides/10-peer-review.html#respond-to-your-review",
+    "href": "slides/10-peer-review.html#respond-to-your-review",
     "title": "Module 10: Peer Review",
-    "section": "Your Own Review",
-    "text": "Your Own Review\nCheck Issues on your repository.\n\nRead it. Do not answer yet: that is Dec 7\nOne comment = change it, or decline with a reason\nCommits say refs #1; the last says closes #1"
+    "section": "Respond To Your Review",
+    "text": "Respond To Your Review\nYour review is an Issue on your repository (Issues tab). Read all of it before changing anything. Make every fix in your own project folder, not the review folder.\n\nReproducibility first. If it did not render for your reviewer, fix that\nEach numbered comment: change it, or decline with a reason\nOne fix per commit. End the message with (refs #1), using your Issue’s number. GitHub then lists that commit on the Issue\n\nExample: Explain why 54 zero-depth rows were dropped (refs #1)\nDesktop: Summary, Commit to main, Push origin\nPositron: stage, message, Commit, Sync"
+  },
+  {
+    "objectID": "slides/10-peer-review.html#reply-then-close-with-a-commit",
+    "href": "slides/10-peer-review.html#reply-then-close-with-a-commit",
+    "title": "Module 10: Peer Review",
+    "section": "Reply, Then Close With A Commit",
+    "text": "Reply, Then Close With A Commit\nReply on the Issue with one line per comment: what changed and in which commit (the short code from the Desktop History tab), or why you declined.\n1. Changed in a1b2c3d: Methods now says 54 rows had depth 0 and why.\n2. Declined: 2019 stays in; it is the event the question is about.\n\nLast fix: end the message with (closes #1). When you push, GitHub closes the Issue and links that commit\nDo not close it with the button: the closing commit is graded\nDone by Sun Dec 13, Issue URL on Canvas Peer Review: Responding"
+  },
+  {
+    "objectID": "slides/10-peer-review.html#tag-v1.0-when-you-are-finished",
+    "href": "slides/10-peer-review.html#tag-v1.0-when-you-are-finished",
+    "title": "Module 10: Peer Review",
+    "section": "Tag v1.0 When You Are Finished",
+    "text": "Tag v1.0 When You Are Finished\nThe instructor grades the commit your latest tag points to.\n\nGitHub website: Releases &gt; Draft a new release, tag v1.0 (Create new tag on publish), target main, Publish release\nGitHub Desktop: push first, History, right-click newest commit, Create Tag… v1.0, Push origin again\nCheck: repo page shows the tag. Fixed something later? Tag v1.1\n\nBy Wed Dec 16, 11:59 PM. Book chapter, Part 3, has the terminal route."
+  },
+  {
+    "objectID": "slides/10-peer-review.html#work-time-25-min",
+    "href": "slides/10-peer-review.html#work-time-25-min",
+    "title": "Module 10: Peer Review",
+    "section": "Work Time (25 min)",
+    "text": "Work Time (25 min)\n\nYour review has arrived: start answering it (previous slides). Reproducibility problems first\nNo review yet: clone your own repository into a new folder and render it. That is exactly what your reviewer sees. Fix any problem in your original folder, then go through the final report checklist (book: Your Project Repository)\nBefore you leave: commit and push from your original folder"
   },
   {
     "objectID": "slides/10-peer-review.html#what-is-next",
     "href": "slides/10-peer-review.html#what-is-next",
     "title": "Module 10: Peer Review",
     "section": "What Is Next",
-    "text": "What Is Next\n\nWed Dec 2, 11:59 PM: review Issue filed, URL on Canvas\nMon Dec 7 (last class): revision workshop, respond and fix\nSun Dec 13: every comment answered; Issue closed by a commit\nWed Dec 16, 11:59 PM: final push + v1.0 tag"
+    "text": "What Is Next\n\nWed Dec 2, 11:59 PM: review Issue filed, URL on Canvas\nMon Dec 7: no class. Optional drop-in help in the usual class time\nSun Dec 13: every comment answered; Issue closed by a commit\nWed Dec 16, 11:59 PM: final push + v1.0 tag"
   },
   {
     "objectID": "slides/10-peer-review.html#before-you-leave",
     "href": "slides/10-peer-review.html#before-you-leave",
     "title": "Module 10: Peer Review",
     "section": "Before You Leave",
-    "text": "Before You Leave\n\nReview Issue filed (or saved in a text file to finish by Dec 2)\nNothing committed or pushed from the review folder\nReview folder deleted (once filed)\nRead the review on your own repository"
+    "text": "Before You Leave\n\nReview Issue filed (or saved in a text file to finish by Dec 2)\nNothing committed or pushed from the review folder\nReview folder deleted (once filed)\nRead the review on your own repository; any fixes committed and pushed"
   }
 ]
