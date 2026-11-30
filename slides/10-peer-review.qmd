@@ -219,22 +219,23 @@ countdown(minutes = 10)
 
 ## Respond To Your Review
 
-Your review is an Issue on **your** repository (**Issues** tab). Read all
-of it before changing anything. Make every fix in your **own** project
-folder, not the review folder.
+Your review is an Issue on **your** repository (**Issues** tab). Make
+every fix in your **own** project folder, not the review folder.
 
-1. **Reproducibility first.** If it did not render for your reviewer, fix that
+1. **Plan first.** Read all of it, change nothing. Order: **does not
+   render** > **analysis** > **presentation**
 2. Each numbered comment: **change it**, or **decline with a reason**
-3. One fix per commit. End the message with `(refs #1)`, using your
-   Issue's number. GitHub then lists that commit on the Issue
+3. **One comment at a time:** change, re-render, check, commit, push.
+   End the message with `(refs #1)` (your Issue's number)
     - Example: `Explain why 54 zero-depth rows were dropped (refs #1)`
     - **Desktop:** Summary, **Commit to main**, **Push origin**
     - **Positron:** stage, message, **Commit**, **Sync**
 
 ## Reply, Then Close With A Commit
 
-Reply on the Issue with one line per comment: what changed and in which
-commit (the short code from the Desktop **History** tab), or why you declined.
+When the fixes are done, reply **once** on the Issue, one line per comment:
+what changed and in which commit (the short code from the Desktop
+**History** tab), or why you declined.
 
 ```text
 1. Changed in a1b2c3d: Methods now says 54 rows had depth 0 and why.
